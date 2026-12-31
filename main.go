@@ -6,10 +6,10 @@ package main
 
 import (
 	"embed"
+	"html/template"
 	"log"
 	"net/http"
 	"os"
-	"text/template"
 )
 
 //go:embed templates/*
